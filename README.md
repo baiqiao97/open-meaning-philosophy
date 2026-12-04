@@ -12,6 +12,10 @@ Open Meaning & Agency Philosophy · 初始公开发行草案 · 2026-12-04
 
 - [《关于出走》](works/about-departure.md)（2026-10-31）：作者公开发表的文章，据原刊截图转录，独立于 AI 整理正文；[网页阅读版](https://baiqiao97.github.io/open-meaning-philosophy/about-departure.html)。
 
+- [《我们能做什么》](works/what-can-we-do.md)（2026.06.14）：客观限制、命运与实践 · 早期思想随笔；[网页阅读版](https://baiqiao97.github.io/open-meaning-philosophy/what-can-we-do.html)。
+- [《关于努力》](works/about-effort.md)（2026.10.09）：结果导向、内外评价与失败成本 · 前置理论原著；[网页阅读版](https://baiqiao97.github.io/open-meaning-philosophy/about-effort.html)。
+- [《给精致利己主义者们的信》](works/letter-to-refined-egoists.md)（2026.11.21）：自我异化与出走理论的应用 · 独立评论；[网页阅读版](https://baiqiao97.github.io/open-meaning-philosophy/letter-to-refined-egoists.html)。
+
 ## 从哪里开始
 
 | 入口 | 适合的问题 |
