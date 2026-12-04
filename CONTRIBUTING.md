@@ -1,6 +1,8 @@
 # 贡献指南
 
-可以通过 GitHub Issues 提出问题、批评和新命题，通过 Pull Requests 提交具体修订，也可以 Fork 建立独立分支。
+普通读者可通过 [匿名投稿表单](https://baiqiao97.github.io/open-meaning-philosophy/feedback.html) 直接提交，无需账号或邮箱。投稿通过 Formspree 交给维护者审查，只有明确授权公开及 CC BY-SA 4.0 的适当内容才会整理发布。私密阅读笔记不上传。
+
+也可以通过 GitHub Issues 提出问题、批评和新命题，通过 Pull Requests 提交具体修订，也可以 Fork 建立独立分支。
 
 建议贡献包含：
 
