@@ -8,6 +8,10 @@ Open Meaning & Agency Philosophy · 初始公开发行草案 · 2026-12-04
 
 共同内核、V1.0、V2.0 已扩充为包含论证与可核对原话的阅读正文。各节保留原简明命题，模块目录仍供快速索引；此前的简明版可在 [历史快照](https://github.com/baiqiao97/open-meaning-philosophy/tree/317153b9ad6ad25b096cfdeed9cb92d79955963c) 中查看。整理性论述不等于作者原话，见 [版本演进与资料归属](CHANGELOG.md)。
 
+## 理论的形成与文献依据
+
+理论从作者在不同时期独立发表的文章及后续讨论中形成。原著是思想依据，理论正文是对其命题、概念关系和论证的系统化整理，而非原著的替代品。共同内核、V1.0 与 V2.0 已纳入四篇文章的相关论述，逐节标注文献来源。读者可通过[原著与模块的文献对应](modules/README.md#原著与模块的文献对应)追溯思想发展；整理性论述不冒充作者原话，不要求所有版本彼此合并。
+
 ## 作者原著
 
 - [《关于出走》](works/about-departure.md)（2026-10-31）：作者公开发表的文章，据原刊截图转录，独立于 AI 整理正文；[网页阅读版](https://baiqiao97.github.io/open-meaning-philosophy/about-departure.html)。
