@@ -24,4 +24,8 @@ Open Meaning & Agency Philosophy · 初始公开发行草案 · 2026-12-04
 
 ## 状态与许可
 
-这是根据原始理论及后续讨论整理的公开发行草案，不是已完成验证的学术体系。发行版编号和模块术语仍可修订。本包建议采用 CC BY-SA 4.0；正式授权仍待发布者确认。详见 [许可说明](LICENSE.md)。
+这是根据原始理论及后续讨论整理的公开发行草案，不是已完成验证的学术体系。发行版编号和模块术语仍可修订。原创内容已按 CC BY-SA 4.0 正式授权。详见 [许可说明](LICENSE.md)。
+
+## 网站
+
+[GitHub Pages 阅读站](https://baiqiao97.github.io/open-meaning-philosophy/)（启用 Pages 后可访问）。网站静态文件位于 `docs/`，发布源为 `main` 分支的 `/docs`。修改理论母本后应同步更新相应 HTML 阅读页。
