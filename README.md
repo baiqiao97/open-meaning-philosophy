@@ -22,13 +22,13 @@ Open Meaning & Agency Philosophy · 初始公开发行草案 · 2026-12-04
 
 ## 早期思想文献与思想谱系
 
-三篇早期文献已按原刊日期独立归档，公开版为精选原文摘录及整理札记，并非全文转录；完整原刊截图由作者私人保存。
+三篇早期文献已按原刊日期独立归档，经作者授权提供完整正文转录；不收录电影海报、剧照及公众号界面。原刊截图由作者私人保存，原有摘录和研究札记另存于 `research/`。
 
 - [《失败，然后怎么办？》](works/failure-then-what.md)（2025-10-20）
 - [《关于成功和失败的后续》](works/success-failure-followup.md)（2025-10-21）
 - [《海上钢琴师和孤独》](works/legend-of-1900-and-solitude.md)（2026-05-23）
 
-[思想演进与文献谱系（2025—2026）](research/intellectual-history.md) · [网页阅读版](https://baiqiao97.github.io/open-meaning-philosophy/intellectual-history.html) · [早期原著摘录](https://baiqiao97.github.io/open-meaning-philosophy/early-works.html)。
+[思想演进与文献谱系（2025—2026）](research/intellectual-history.md) · [网页阅读版](https://baiqiao97.github.io/open-meaning-philosophy/intellectual-history.html) · [早期原著全文](https://baiqiao97.github.io/open-meaning-philosophy/early-works.html)。
 
 ## 从哪里开始
 
