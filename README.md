@@ -20,6 +20,16 @@ Open Meaning & Agency Philosophy · 初始公开发行草案 · 2026-12-04
 - [《关于努力》](works/about-effort.md)（2026.10.09）：结果导向、内外评价与失败成本 · 前置理论原著；[网页阅读版](https://baiqiao97.github.io/open-meaning-philosophy/about-effort.html)。
 - [《给精致利己主义者们的信》](works/letter-to-refined-egoists.md)（2026.11.21）：自我异化与出走理论的应用 · 独立评论；[网页阅读版](https://baiqiao97.github.io/open-meaning-philosophy/letter-to-refined-egoists.html)。
 
+## 早期思想文献与思想谱系
+
+三篇早期文献已按原刊日期独立归档，公开版为精选原文摘录及整理札记，并非全文转录；完整原刊截图由作者私人保存。
+
+- [《失败，然后怎么办？》](works/failure-then-what.md)（2025-10-20）
+- [《关于成功和失败的后续》](works/success-failure-followup.md)（2025-10-21）
+- [《海上钢琴师和孤独》](works/legend-of-1900-and-solitude.md)（2026-05-23）
+
+[思想演进与文献谱系（2025—2026）](research/intellectual-history.md) · [网页阅读版](https://baiqiao97.github.io/open-meaning-philosophy/intellectual-history.html) · [早期原著摘录](https://baiqiao97.github.io/open-meaning-philosophy/early-works.html)。
+
 ## 从哪里开始
 
 | 入口 | 适合的问题 |
